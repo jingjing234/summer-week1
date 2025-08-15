@@ -1,0 +1,26 @@
+div{
+    width: 400px;
+    height: 480px;
+    background-color: antiquewhite;
+
+    padding: 20px;
+    border-radius: 10px;
+}
+
+img{
+    width: 400px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+h1{
+    color: rgb(237, 122, 141);
+}
+
+p{
+    color: black;;
+}
+
+button{
+    width: 400px;
+}
